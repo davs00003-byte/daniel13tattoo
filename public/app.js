@@ -153,7 +153,7 @@ function steps(){const r=stepsEl.getBoundingClientRect(),p=Math.max(0,Math.min(1
 const chips=$$('.chip'),bxs=$$('.bx');
 chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute('aria-pressed',x===c));const f=c.dataset.f;bxs.forEach(b=>b.classList.toggle('dim',f!=='all'&&!b.dataset.c.split(' ').includes(f)))}));
 const lb=$('#lb');
-bxs.forEach(b=>b.addEventListener('click',()=>{lbKey=b.dataset.k;$('#lbImg').src='img/'+b.dataset.img+'-1600.jpg';$('#lbImg').alt=b.querySelector('img').alt;$('#lbK').textContent='Daniel13 · Black & Grey';$('#lbT').textContent=t(lbKey);updWa();if(lb.showModal)lb.showModal()}));
+bxs.forEach(b=>b.addEventListener('click',()=>{lbKey=b.dataset.k;$('#lbImg').src='img/'+b.dataset.img+'-1600.jpg?v=2';$('#lbImg').alt=b.querySelector('img').alt;$('#lbK').textContent='Daniel13 · Black & Grey';$('#lbT').textContent=t(lbKey);updWa();if(lb.showModal)lb.showModal()}));
 $('#lbX').addEventListener('click',()=>lb.close());lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 
 /* ---------- marquee with scroll velocity ---------- */
